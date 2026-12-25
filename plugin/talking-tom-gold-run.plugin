@@ -1,0 +1,10 @@
+#!name=Talking Tom Gold Run 去广告
+#!desc=把 Outfit7 广告竞价接口（拍卖 + 自家 DSP）的返回改成空结果，游戏内不再展示广告。MITM + 脚本改写，不拦截域名。
+#!author=mon
+
+[Script]
+http-response ^https://hb-af(-us-central1)?\.outfit7\.com/o7/openrtb2/auction script-path=https://raw.githubusercontent.com/suzizisu/loon-rules/main/plugin/talking-tom-gold-run.js, requires-body=true
+http-response ^https://bidder\.dsp\.outfit7\.com/bid script-path=https://raw.githubusercontent.com/suzizisu/loon-rules/main/plugin/talking-tom-gold-run.js, requires-body=true
+
+[Mitm]
+hostname = hb-af-us-central1.outfit7.com, hb-af.outfit7.com, bidder.dsp.outfit7.com

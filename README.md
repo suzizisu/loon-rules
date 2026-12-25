@@ -25,6 +25,7 @@ Loon 规则与插件。分两个文件夹：
 | --- | --- | --- |
 | [plugin/meta.plugin](plugin/meta.plugin) | Meta | 和 `rule/meta.list` 同一份规则的插件版，已不再装进 Loon（改由订阅承载），留作备用。 |
 | [plugin/google-ads.plugin](plugin/google-ads.plugin) | Google Ads | 和 `rule/google-ads.list` 同一份规则的插件版，已不再装进 Loon（改由订阅承载），留作备用。 |
+| [plugin/talking-tom-gold-run.plugin](plugin/talking-tom-gold-run.plugin) | Talking Tom Gold Run 去广告 | 汤姆猫跑酷去广告：MITM + 脚本改写，把 Outfit7 广告竞价接口（拍卖 hb-af、DSP 出价 bidder.dsp）的返回改成空结果，游戏内不再展示广告。脚本在 [plugin/talking-tom-gold-run.js](plugin/talking-tom-gold-run.js)。2026-12-25 抓包确认的广告接口。 |
 
 以后真正的插件（比如游戏去广告）也放这个文件夹。
 
