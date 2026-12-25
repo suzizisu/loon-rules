@@ -15,9 +15,9 @@ Loon 规则与插件。分两个文件夹：
 订阅链接（Loon 里添加远程规则时粘贴）：
 
 - Meta：`https://raw.githubusercontent.com/suzizisu/loon-rules/main/rule/meta.list`
-- Google Ads：`https://cdn.jsdelivr.net/gh/suzizisu/loon-rules@main/rule/google-ads.list`
+- Google Ads：`https://raw.githubusercontent.com/suzizisu/loon-rules/main/rule/google-ads.list`
 
-（Google Ads 这个订阅装的时候 raw.githubusercontent.com 那边一直返回 503，改走 jsDelivr 镜像才装上。Meta 那个用 raw 链接是好的。如果以后刷新 Google Ads 拿到的还是旧内容，可能是 jsDelivr 缓存没更新，等一等或重新订阅。）
+（Google Ads 这个订阅最开始用 raw 链接装的时候一直返回 503，改走 jsDelivr 镜像才装上；后来文件夹改名成 rule 之后再用 raw 链接订阅，一次就成功了，原因不明。如果以后刷新 Google Ads 出问题，可以试试 jsDelivr 镜像：`https://cdn.jsdelivr.net/gh/suzizisu/loon-rules@main/rule/google-ads.list`。）
 
 ## plugin
 
